@@ -41,7 +41,7 @@ useful visual insights and decision-support information.
 **Tech:** Python · AI/ML · Data Processing · Visualization
 
 <p>
-  <a href="https://github.com/YOUR_USERNAME/VADAS">
+  <a href="https://github.com/Sanket-Rath/VADAS">
     <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
@@ -66,7 +66,7 @@ between **audio, text and Braille**.
 **Tech:** React · TypeScript · Vite · Tailwind CSS · Audio APIs
 
 <p>
-  <a href="https://github.com/YOUR_USERNAME/SparshVaani">
+  <a href="https://github.com/Sanket-Rath/SparshVaani">
     <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
@@ -91,7 +91,7 @@ accessible and structured health-related information.
 **Tech:** Python · FastAPI · NLP · RAG · LLMs · Vector Search
 
 <p>
-  <a href="https://github.com/YOUR_USERNAME/ArogyaAI">
+  <a href="https://github.com/Sanket-Rath/ArogyaAI">
     <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
@@ -115,7 +115,7 @@ manage medication schedules and reminders.
 **Tech:** React · JavaScript · Web APIs · Frontend Development
 
 <p>
-  <a href="https://github.com/YOUR_USERNAME/MediBuddy">
+  <a href="https://github.com/Sanket-Rath/MediBuddy">
     <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
@@ -159,14 +159,14 @@ manage medication schedules and reminders.
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_title=true&hide_border=true&theme=dark"
+    src="https://github-readme-stats.vercel.app/api?username=Sanket-Rath&show_icons=true&hide_title=true&hide_border=true&theme=dark"
     alt="GitHub Statistics"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Sanket-Rath&theme=dark&hide_border=true"
     alt="GitHub Streak"
   />
 </p>
