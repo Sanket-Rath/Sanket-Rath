@@ -26,10 +26,10 @@ Projects where I explore **AI, accessibility, healthcare, and full-stack systems
 
 ## 🔬 VADAS
 
-### Visual Analytics & Decision Assistance System
+### Virtual Autonomous Driver Assistance System
 
-An AI-driven system focused on transforming complex data into
-useful visual insights and decision-support information.
+An AI-powered driver-assistance system combining drivable-road segmentation and 
+multi-class road object detection for real-time Indian road perception.
 
 **Focus:**
 - Artificial Intelligence
